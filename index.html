@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff8ed">
+    <meta
+      name="description"
+      content="Thoughtful handmade pottery, textiles and home accents from Craft Corner."
+    >
+    <title>
+      Craft Corner | Handmade, with heart
+    </title>
+    <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400..700&family=Playfair+Display:wght@500..700&display=swap"
+      rel="stylesheet"
+    >
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.4/dist/aos.css">
+    <link rel="stylesheet" href="CSS/style.css">
+    <style>
+      .offer-banner {
+        background: #f7c959;
+        color: #3b281f;
+        padding: .7rem 1rem;
+        text-align: center;
+        font-size: .9rem;
+      }
+      .offer-banner a {
+        font-weight: 700;
+      }
+    </style>
+    <script src="js/script.js" defer>
+    </script>
+  </head>
+  <body id="top">
+    <div class="offer-banner">
+      Small batch, big heart.
+      <a href="#products" style="text-decoration-thickness: 1px; color: #8e3928;">
+        Find a one-of-a-kind piece →
+      </a>
+    </div>
+    <header class="site-header">
+      <nav class="navbar container" aria-label="Main navigation">
+        <a class="logo" href="#top">
+          <span class="logo-mark">
+            <i class="fa-solid fa-leaf" aria-hidden="true">
+            </i>
+          </span>
+          craft
+          <span>
+            corner
+          </span>
+        </a>
+        <button
+          class="menu-toggle"
+          id="menu-toggle"
+          type="button"
+          aria-label="Open navigation"
+          aria-expanded="false"
+        >
+          <i class="fa-solid fa-bars">
+          </i>
+        </button>
+        <div class="nav-links" id="nav-links">
+          <a href="#about">
+            Our story
+          </a>
+          <a href="#products">
+            The collection
+          </a>
+          <a href="#studio">
+            In the studio
+          </a>
+          <a href="#contact">
+            Say hello
+          </a>
+        </div>
+        <div class="nav-actions">
+          <button class="icon-button music-button" id="music-button" type="button" aria-pressed="false">
+            <i class="fa-solid fa-music">
+            </i>
+            <span>
+              Play studio music
+            </span>
+          </button>
+          <button class="cart-button" id="cart-button" type="button" aria-label="Shopping bag, 0 items">
+            <i class="fa-solid fa-bag-shopping">
+            </i>
+            <span>
+              Bag
+            </span>
+            <span class="cart-count" id="cart-count">
+              0
+            </span>
+          </button>
+        </div>
+      </nav>
+    </header>
+    <main>
+      <section id="home" class="hero container">
+        <div class="hero-copy" data-aos="fade-up">
+          <p class="eyebrow">
+            <span class="eyebrow-line">
+            </span>
+            Made slowly. Made to stay.
+          </p>
+          <h1>
+            Little things,
+            <br>
+            <em>
+              made with heart.
+            </em>
+          </h1>
+          <p class="hero-intro">
+            Handmade pottery, thoughtful textiles and joyful little details for the places
+            you call home.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-dark" href="#products">
+              Explore the collection
+              <i class="fa-solid fa-arrow-right">
+              </i>
+            </a>
+            <button
+              class="button button-light"
+              id="welcome-button"
+              type="button"
+              onclick="alert('Welcome to our handmade corner!')"
+            >
+              <i class="fa-regular fa-heart">
+              </i>
+              A little hello
+            </button>
+          </div>
+          <p class="hero-note">
+            <i class="fa-solid fa-seedling">
+            </i>
+            Made in small batches across India
+          </p>
+        </div>
+        <div class="hero-art" data-aos="fade-left">
+          <img
+            src="https://images.unsplash.com/photo-1493106641515-6b5631de4bb9?auto=format&fit=crop&w=1100&q=85"
+            alt="Handmade craft pieces arranged on a work table"
+          >
+        </div>
+        <div class="hero-bottom">
+          <span>
+            Thoughtful objects for everyday rituals
+          </span>
+          <a href="#about" aria-label="Scroll to our story">
+            <i class="fa-solid fa-arrow-down">
+            </i>
+          </a>
+          <span>
+            Est. with love · India
+          </span>
+        </div>
+      </section>
+      <section id="about" class="about-section section-pad">
+        <div class="container about-grid">
+          <div class="about-visual" data-aos="fade-right">
+            <img
+              src="https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=900&q=85"
+              alt="Artisan ceramic cup with a soft handmade glaze"
+              loading="lazy"
+            >
+            <span class="image-caption">
+              A little texture, a lot of care.
+            </span>
+          </div>
+          <div class="about-copy" data-aos="fade-up">
+            <p class="eyebrow">
+              A note from our little corner
+            </p>
+            <h2>
+              Objects with a story
+              <br>
+              in every
+              <em>
+                small detail.
+              </em>
+            </h2>
+            <p>
+              Craft Corner is a happy home for handmade finds: pottery shaped by hand, bags
+              woven for everyday adventures, and small details that make a room feel like
+              yours.
+            </p>
+            <p>
+              We celebrate the lovely little variations that come with making things slowly.
+              No two pieces are quite alike, and that is the magic.
+            </p>
+            <ul class="value-list">
+              <li>
+                <i class="fa-solid fa-hands">
+                </i>
+                Made by independent makers
+              </li>
+              <li>
+                <i class="fa-solid fa-recycle">
+                </i>
+                Thoughtful, lasting materials
+              </li>
+              <li>
+                <i class="fa-solid fa-gift">
+                </i>
+                Gift wrapping on request
+              </li>
+            </ul>
+            <button class="text-button" id="personalize-button" type="button">
+              Find your perfect piece
+              <i class="fa-solid fa-arrow-right">
+              </i>
+            </button>
+            <p id="personal-message" class="inline-message" aria-live="polite">
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="products" class="collection-section section-pad">
+        <div class="container">
+          <div class="section-heading" data-aos="fade-up">
+            <div>
+              <p class="eyebrow">
+                The current favourites
+              </p>
+              <h2>
+                Made for
+                <em>
+                  your everyday.
+                </em>
+              </h2>
+            </div>
+            <p>
+              One-of-a-kind details, made to bring a little joy to your day.
+            </p>
+          </div>
+          <div id="product-list" class="product-grid">
+          </div>
+          <div class="collection-foot">
+            <p>
+              <i class="fa-regular fa-circle-check">
+              </i>
+              Every piece is made or finished by hand.
+            </p>
+            <button id="clear-cart-button" class="text-button" type="button">
+              Clear your bag
+              <i class="fa-regular fa-trash-can">
+              </i>
+            </button>
+          </div>
+          <p id="cart-message" class="inline-message" aria-live="polite">
+          </p>
+        </div>
+      </section>
+      <section class="custom-banner section-pad">
+        <div class="container custom-inner" data-aos="zoom-in">
+          <div>
+            <p class="eyebrow">
+              A gift with their name on it?
+            </p>
+            <h2>
+              Make it
+              <em>
+                personal.
+              </em>
+            </h2>
+            <p>
+              Colours, small custom touches and gift-ready wrapping. Tell us what you have
+              in mind.
+            </p>
+          </div>
+          <a class="button button-cream" href="#contact">
+            Ask about a custom order
+            <i class="fa-solid fa-arrow-right">
+            </i>
+          </a>
+        </div>
+      </section>
+      <section id="studio" class="studio-section section-pad">
+        <div class="container">
+          <div class="section-heading" data-aos="fade-up">
+            <div>
+              <p class="eyebrow">
+                A peek behind the scenes
+              </p>
+              <h2>
+                A slower kind of
+                <em>
+                  making.
+                </em>
+              </h2>
+            </div>
+            <p>
+              Put your feet up and spend a moment in the studio.
+            </p>
+          </div>
+          <div class="media-grid">
+            <article class="media-card" data-aos="fade-up">
+              <div class="media-heading">
+                <span class="media-icon">
+                  <i class="fa-solid fa-volume-high">
+                  </i>
+                </span>
+                <div>
+                  <h3>
+                    Studio sounds
+                  </h3>
+                  <p>
+                    A gentle, original loop made for a slow browse.
+                  </p>
+                </div>
+              </div>
+              <audio id="studio-audio" controls preload="metadata">
+                <source src="audio/craft-corner-theme.wav" type="audio/wav">
+                Your browser does not support the audio player.
+              </audio>
+                <p class="media-caption">
+                  Original studio music plays on entry when allowed. You can pause it at any time.
+                </p>
+              <p class="media-caption">
+                Music is always your choice. Pause it at any time using the music button or
+                player controls.
+              </p>
+            </article>
+            <article class="media-card" data-aos="fade-up" data-aos-delay="100">
+              <div class="media-heading">
+                <span class="media-icon">
+                  <i class="fa-solid fa-film">
+                  </i>
+                </span>
+                <div>
+                  <h3>
+                    A little garden inspiration
+                  </h3>
+                  <p>
+                    A short, quiet clip to pair with your studio break.
+                  </p>
+                </div>
+              </div>
+              <video controls preload="metadata" playsinline poster="images/video-poster.svg">
+                <source src="https://interactive-examples.mdn.mozilla.net/media/cc0-videos/flower.mp4" type="video/mp4">
+                Your browser does not support this video.
+              </video>
+              <p class="media-caption">
+                Video hosted by MDN's interactive HTML examples.
+              </p>
+            </article>
+          </div>
+          <article class="youtube-card" data-aos="fade-up">
+            <div class="youtube-copy">
+              <p class="eyebrow">
+                Maker's moment
+              </p>
+              <h3>
+                Watch a pot take shape.
+              </h3>
+              <p>
+                Settle in for a pottery making session, from clay to a finished piece.
+              </p>
+              <a
+                href="https://www.youtube.com/watch?v=gAzaeA-ifNE"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="text-button"
+              >
+                Open video on YouTube
+                <i class="fa-solid fa-arrow-up-right-from-square">
+                </i>
+              </a>
+            </div>
+            <div class="iframe-wrap">
+              <iframe
+                src="https://www.youtube-nocookie.com/embed/gAzaeA-ifNE"
+                title="Handmade pottery teapot making ASMR video on YouTube"
+                loading="lazy"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen
+              >
+              </iframe>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section id="pricing" class="pricing-section section-pad">
+        <div class="container pricing-grid">
+          <div>
+            <p class="eyebrow">
+              Made just for you
+            </p>
+            <h2>
+              Custom orders,
+              <br>
+              <em>
+                made simple.
+              </em>
+            </h2>
+            <p>
+              Have a colour, size or gift idea? Here's a little guide to where custom
+              projects start.
+            </p>
+            <a class="text-button" href="#contact">
+              Let's talk about it
+              <i class="fa-solid fa-arrow-right">
+              </i>
+            </a>
+          </div>
+          <div class="price-table-wrap">
+            <table>
+              <caption>
+                Starting prices for custom orders
+              </caption>
+              <thead>
+                <tr>
+                  <th scope="col">
+                    The idea
+                  </th>
+                  <th scope="col">
+                    A little detail
+                  </th>
+                  <th scope="col">
+                    From
+                  </th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>
+                    Small item
+                  </td>
+                  <td>
+                    Name or colour change
+                  </td>
+                  <td>
+                    ₹150
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    Medium item
+                  </td>
+                  <td>
+                    Custom size or design
+                  </td>
+                  <td>
+                    ₹450
+                  </td>
+                </tr>
+                <tr>
+                  <td>
+                    Gift set
+                  </td>
+                  <td>
+                    Two or more pieces
+                  </td>
+                  <td>
+                    ₹799
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+      <section id="find-us" class="find-section section-pad">
+        <div class="container find-grid">
+          <div>
+            <p class="eyebrow">
+              A little corner, everywhere
+            </p>
+            <h2>
+              Made in India,
+              <br>
+              <em>
+                sent with care.
+              </em>
+            </h2>
+            <p>
+              We're an online craft store and welcome enquiries from across India. Get in
+              touch and we'll help your new favourite piece find its way home.
+            </p>
+            <a
+              href="https://www.openstreetmap.org/?mlat=20.5937&mlon=78.9629#map=4/20.59/78.96"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-button"
+            >
+              Explore the map
+              <i class="fa-solid fa-arrow-up-right-from-square">
+              </i>
+            </a>
+          </div>
+          <div class="map-frame">
+            <iframe
+              title="OpenStreetMap view of India"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=68.1%2C6.5%2C97.4%2C35.6&amp;layer=mapnik"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            >
+            </iframe>
+          </div>
+        </div>
+      </section>
+      <section id="contact" class="contact-section section-pad">
+        <div class="container contact-grid">
+          <div>
+            <p class="eyebrow">
+              Your note is welcome
+            </p>
+            <h2>
+              Have something
+              <br>
+              in
+              <em>
+                mind?
+              </em>
+            </h2>
+            <p>
+              Ask about a piece, a custom order, or simply say hello. We love a thoughtful
+              note.
+            </p>
+            <div class="contact-detail">
+              <i class="fa-regular fa-envelope">
+              </i>
+              <a href="mailto:craftcorner@example.com">
+                craftcorner@example.com
+              </a>
+            </div>
+            <div class="social-links">
+              <a class="external-link" href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-instagram">
+                </i>
+                Instagram
+              </a>
+              <a class="external-link" href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-facebook">
+                </i>
+                Facebook
+              </a>
+            </div>
+          </div>
+          <form id="contact-form" class="contact-form" novalidate>
+            <label for="name">
+              Your name
+            </label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              autocomplete="name"
+              placeholder="What should we call you?"
+              aria-describedby="name-error"
+              required
+            >
+            <small id="name-error" class="field-error">
+            </small>
+            <label for="email">
+              Email address
+            </label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              autocomplete="email"
+              placeholder="you@example.com"
+              aria-describedby="email-error"
+              required
+            >
+            <small id="email-error" class="field-error">
+            </small>
+            <label for="message">
+              Your note
+            </label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Tell us what you're thinking..."
+              aria-describedby="message-error"
+              required
+            >
+            </textarea>
+            <small id="message-error" class="field-error">
+            </small>
+            <button class="button button-dark" type="submit">
+              Send your note
+              <i class="fa-solid fa-arrow-right">
+              </i>
+            </button>
+            <p id="form-result" class="inline-message" aria-live="polite">
+            </p>
+            <p class="form-note">
+              Demo form: your note stays on this device and isn't sent anywhere.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="logo" href="#top">
+          <span class="logo-mark">
+            <i class="fa-solid fa-leaf">
+            </i>
+          </span>
+          craft
+          <span>
+            corner
+          </span>
+        </a>
+        <p>
+          Little things, made with heart.
+          <span>
+            ©
+            <span id="year">
+            </span>
+            Craft Corner
+          </span>
+        </p>
+        <a href="#top" class="back-top">
+          Back to top
+          <i class="fa-solid fa-arrow-up">
+          </i>
+        </a>
+      </div>
+    </footer>
+    <button id="back-to-top" class="floating-top" type="button" aria-label="Back to top">
+      <i class="fa-solid fa-arrow-up">
+      </i>
+    </button>
+    <audio id="background-music" loop preload="none">
+      <source src="audio/craft-corner-theme.wav" type="audio/wav">
+      Your browser does not support background audio.
+    </audio>
+    <script>
+      /* Internal JavaScript demonstration; site behavior lives in js/script.js. */
+      window.CraftCornerDemo = { greeting: 'Welcome to our handmade corner!' };
+    </script>
+    <script src="https://unpkg.com/aos@2.3.4/dist/aos.js">
+    </script>
+  </body>
+</html>
+
